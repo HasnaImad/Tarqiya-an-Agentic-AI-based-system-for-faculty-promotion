@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.env
+data/
+*.db
+.streamlit/secrets.toml
+.idea/
+.vscode/
+node_modules/
+package-lock.json
+
+# Local-only tooling and generated schema files (kept on the developer machine, not on GitHub)
+docs/
+scripts/
